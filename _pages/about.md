@@ -30,7 +30,9 @@ I'm currently a member of [Max Simchowitz](https://msimchowitz.github.io/)'s lab
 
 Previously I worked on reinforcement learning for quadrupeds to climb hills, mentored by Prof. Aaron Johnson at the [Robomechanics Lab](https://www.cmu.edu/me/robomechanicslab/). I was inspired by the insane agility of mountain goats and hope RL can get us closer to robo-goats.
 
-**Highest-information bits per medium, by digestion time**
+<br>
+
+**My highest-information bits per medium, by digestion time**
 
 - **Word:** *timshel*
 - **X post:** [Karpathy's post on HackerTube](https://x.com/karpathy/status/2116957135661945283)
