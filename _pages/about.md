@@ -32,7 +32,7 @@ Previously I worked on reinforcement learning for quadrupeds to climb hills, men
 
 <br>
 
-**My highest-information bits per medium**
+**My most interesting find in each medium**
 
 - **Word:** *timshel*
 - **X post:** [Karpathy's post on HackerTube](https://x.com/karpathy/status/2116957135661945283)
