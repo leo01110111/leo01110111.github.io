@@ -37,7 +37,8 @@ Previously I worked on reinforcement learning for quadrupeds to climb hills, men
 - **Comic:** [xkcd: Internet Friends](https://xkcd.com/3338/)
 - **Movie:** *The Grand Budapest Hotel*
 - **Paper:** [The Platonic Representation Hypothesis](https://arxiv.org/abs/2405.07987)
-- **Book:** [*Surely You're Joking, Mr. Feynman!*](https://www.softouch.on.ca/kb/data/Surely%20You're%20Joking,%20Mr.%20Feynman!.pdf), a great inspiration for me
+- **Book:** [*Surely You're Joking, Mr. Feynman!*](https://www.softouch.on.ca/kb/data/Surely%20You're%20Joking,%20Mr.%20Feynman!.pdf)
+- **Word:** *timshel*
 - **Lecture series:** [3Blue1Brown — Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 
 ### Open questions
