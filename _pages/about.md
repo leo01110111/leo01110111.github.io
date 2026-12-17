@@ -34,7 +34,7 @@ Previously I worked on reinforcement learning for quadrupeds to climb hills, men
 
 - **X post:** [Karpathy's post on HackerTube](https://x.com/karpathy/status/2116957135661945283)
 - **Song:** *Call It Fate, Call It Karma* — The Strokes
-- **Comic:** [xkcd: Internet Friends](https://xkcd.com/)
+- **Comic:** [xkcd: Internet Friends](https://xkcd.com/3338/)
 - **Movie:** *The Grand Budapest Hotel*
 - **Paper:** [The Platonic Representation Hypothesis](https://arxiv.org/abs/2405.07987)
 - **Book:** [*Surely You're Joking, Mr. Feynman!*](https://www.softouch.on.ca/kb/data/Surely%20You're%20Joking,%20Mr.%20Feynman!.pdf), a great inspiration for me
