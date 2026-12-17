@@ -43,7 +43,7 @@ Previously I worked on reinforcement learning for quadrupeds to climb hills, men
 - **Book:** [*Surely You're Joking, Mr. Feynman!*](https://www.softouch.on.ca/kb/data/Surely%20You're%20Joking,%20Mr.%20Feynman!.pdf)
 - **Lecture series:** [3Blue1Brown — Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 
-**Open questions**
+**I'd like to know more about**
 
 - What's actually the connection between CS theory and AI?
 - What's actually going on in biology these days?
