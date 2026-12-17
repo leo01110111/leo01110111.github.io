@@ -30,4 +30,18 @@ I'm currently a member of [Max Simchowitz](https://msimchowitz.github.io/)'s lab
 
 Previously I worked on reinforcement learning for quadrupeds to climb hills, mentored by Prof. Aaron Johnson at the [Robomechanics Lab](https://www.cmu.edu/me/robomechanicslab/). I was inspired by the insane agility of mountain goats and hope RL can get us closer to robo-goats.
 
-*[Surely You're Joking, Mr. Feynman!](https://www.softouch.on.ca/kb/data/Surely%20You're%20Joking,%20Mr.%20Feynman!.pdf)* is my favorite book and a great inspiration for me.
+### Favorites
+
+- **X post:** [Karpathy's post on HackerTube](https://x.com/karpathy/status/2116957135661945283)
+- **Song:** *Call It Fate, Call It Karma* — The Strokes
+- **Comic:** [xkcd: Internet Friends](https://xkcd.com/)
+- **Movie:** *The Grand Budapest Hotel*
+- **Paper:** [The Platonic Representation Hypothesis](https://arxiv.org/abs/2405.07987)
+- **Book:** [*Surely You're Joking, Mr. Feynman!*](https://www.softouch.on.ca/kb/data/Surely%20You're%20Joking,%20Mr.%20Feynman!.pdf), a great inspiration for me
+- **Lecture series:** [3Blue1Brown — Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
+
+### Open questions
+
+- What's actually the connection between CS theory and AI?
+- What's actually going on in biology these days?
+- How do we simulate life?
