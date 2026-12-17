@@ -49,4 +49,4 @@ Previously I worked on reinforcement learning for quadrupeds to climb hills, men
 - What's actually going on in biology these days?
 - How do we simulate life?
 
-If any of this strikes a chord with you, we should definitely hang out! [leokingw@andrew.cmu.edu](mailto:leokingw@andrew.cmu.edu)
+If any of this strikes a chord with you, we should definitely hang out! leokingw [at] andrew [dot] cmu [dot] edu
