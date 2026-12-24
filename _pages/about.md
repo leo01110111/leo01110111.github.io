@@ -24,6 +24,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
+I want to build safe, loving, and helpful robots.
+
 I want to build the intelligence of general purpose robots.
 
 I'm currently a member of [Max Simchowitz](https://msimchowitz.github.io/)'s lab, focusing on dexterous manipulation.
