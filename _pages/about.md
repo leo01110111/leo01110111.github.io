@@ -45,6 +45,7 @@ Previously I worked on reinforcement learning for quadrupeds to climb hills, men
 
 **I'd like to know more about**
 
+- **How do we build machines that love us?**
 - What's actually the connection between CS theory and AI?
 - What's actually going on in biology these days?
 - How do we simulate life?
