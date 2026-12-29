@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I want to build safe, loving, and helpful robots that encourage the better angels of our nature.
+I want to build helpful and safe robots that encourage the better angels of our nature.
 
 I'm currently a member of [Max Simchowitz](https://msimchowitz.github.io/)'s lab, focusing on dexterous manipulation.
 
@@ -45,7 +45,7 @@ Previously I worked on reinforcement learning for quadrupeds to climb hills, men
 
 **I'd like to know more about**
 
-- How do we build machines that love us?
+- How do we align AI to benefit humans?
 - What's actually the connection between CS theory and AI?
 - What's actually going on in biology these days?
 
