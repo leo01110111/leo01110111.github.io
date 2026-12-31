@@ -48,6 +48,6 @@ Previously I worked on reinforcement learning for quadrupeds to climb hills, men
 - How do we align AI to benefit humans?
 - What's actually the connection between CS theory and AI?
 - What's actually going on in biology these days?
-- How to build programming languages that are more understandable and lossless? (So I don't need to read AI slop)
+- How to build programming languages that are more understandable and lossless? (aka how do we turn AI slop into AI gold?)
 
 If any of this strikes a chord with you, we should definitely hang out! leokingw [at] andrew [dot] cmu [dot] edu
